@@ -7,7 +7,7 @@ Email Me 👉 ✉️ **sssnikhilsingh25@gmail.com** For Collaboration/Project or
 - 🌱 **I’m currently learning:** Future tech skills
 - 🤔 **I’m looking for help with:** Some good ideas
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
+- 📫 **How to reach me:** sssnikhilsingh25@gmail.com
 - 😄 **Pronouns:** Nikhil
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
